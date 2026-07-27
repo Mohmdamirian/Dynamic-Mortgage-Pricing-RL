@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mortgage-pricing-rl"
+version = "1.0.0"
+description = "Synthetic mortgage pricing with an MDP and Deep Q-Network"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Gopika Raj" },
+  { name = "Mohammad Amirian" },
+  { name = "Mohammadreza Tabatabaei" },
+]
+dependencies = [
+  "numpy>=1.26,<3",
+  "matplotlib>=3.8,<4",
+  "torch>=2.2,<3",
+]
+
+[project.urls]
+Repository = "https://github.com/Mohmdamirian/dynamic-mortgage-pricing-rl"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+mortgage_pricing = ["py.typed"]
